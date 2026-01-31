@@ -1,0 +1,6 @@
+Pregnancies,Glucose (mg/dL),Blood Pressure (mm Hg),Skin Thickness (mm),Insulin (mu U/ml),BMI (Weight in kg/(height in m)^2),Diabetes Pedigree Function,Age (Years),output,timestamp
+3,168,72,35,0,33.6,0.627,50,⚠️ High Risk: The model predicts a positive result for Diabetes.,2026-01-31 18:51:22.748317
+1,85,66,29,0,26.6,0.351,31,✅ Low Risk: The model predicts a negative result for Diabetes.,2026-01-31 18:57:03.688469
+2,120,70,20,79,28.5,0.45,25,✅ Low Risk: The model predicts a negative result for Diabetes.,2026-01-31 19:00:27.667134
+2,120,70,20,79,28.5,0.45,25,"✅ Low Risk (3.0%): 
+STATUS: Low Chance / Healthy",2026-01-31 19:11:58.735103
